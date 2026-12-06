@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block titulo %}Ranking{% endblock %}
+{% block contenido %}
+<section class="tarjeta ranking">
+  <h1>Ranking</h1>
+  {% if resumen %}
+  <p class="ayuda">{{ resumen.get("partidas", 0) }} partidas jugadas ·
+    mejor puntuación {{ resumen.get("mejor_puntuacion", "–") }} ·
+    precisión media {{ ((resumen.get("precision_media") or 0) * 100) | round(1) }} %</p>
+  {% endif %}
+
+  {% if filas is none %}
+  <p class="aviso">El ranking todavía no está disponible (falta persistence/consultas.py o la base de datos).</p>
+  {% elif not filas %}
+  <p class="aviso">Aún no hay partidas guardadas. ¡Jugad una!</p>
+  {% else %}
+  <table class="tabla">
+    <thead><tr><th>#</th><th>Jugador</th><th>Puntuación</th><th>Precisión</th><th>Racha máx.</th><th>Canción</th><th>Fecha</th></tr></thead>
+    <tbody>
+      {% for f in filas %}
+      <tr>
+        <td>{{ loop.index }}</td>
+        <td>{{ f.get("nombre", "–") }}</td>
+        <td>{{ f.get("puntuacion", 0) }}</td>
+        <td>{{ ((f.get("precision") or 0) * 100) | round(1) }} %</td>
+        <td>{{ f.get("racha_max", 0) }}</td>
+        <td>{{ f.get("cancion", "–") }}</td>
+        <td>{{ f.get("fecha", "–") }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% endif %}
+</section>
+{% endblock %}

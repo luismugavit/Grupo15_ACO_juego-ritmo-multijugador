@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block titulo %}Dashboard{% endblock %}
+{% block contenido %}
+<section class="dashboard">
+  <div class="dash-cabecera">
+    <h1>Dashboard en tiempo real</h1>
+    <p id="dash-partida" class="ayuda">Esperando una partida…</p>
+  </div>
+
+  <div class="dash-jugadores">
+    {% for j in ["1", "2"] %}
+    <article class="tarjeta dash-jugador j{{ j }}">
+      <h2 id="d-nombre-{{ j }}">Jugador {{ j }}</h2>
+      <dl class="metricas">
+        <div><dt>Puntos</dt><dd id="d-puntos-{{ j }}">0</dd></div>
+        <div><dt>Precisión</dt><dd id="d-precision-{{ j }}">–</dd></div>
+        <div><dt>Aciertos</dt><dd id="d-aciertos-{{ j }}">0</dd></div>
+        <div><dt>Fallos</dt><dd id="d-fallos-{{ j }}">0</dd></div>
+        <div><dt>Racha</dt><dd id="d-racha-{{ j }}">0</dd></div>
+        <div><dt>Perfectos</dt><dd id="d-perfectos-{{ j }}">0</dd></div>
+        <div><dt>Desvío medio</dt><dd id="d-desvio-{{ j }}">–</dd></div>
+        <div><dt>Latencia media</dt><dd id="d-latencia-{{ j }}">–</dd></div>
+      </dl>
+    </article>
+    {% endfor %}
+  </div>
+
+  <article class="tarjeta">
+    <h2>Desvío de cada pulsación</h2>
+    <p class="ayuda">Puntos por encima de la línea central = pulsación tarde; por debajo = pronto. La franja marca ±40 ms (perfecto).</p>
+    <canvas id="grafica-desvios" class="grafica"></canvas>
+    <p class="leyenda"><span class="punto j1"></span><span id="leyenda-1">Jugador 1</span>
+      <span class="punto j2"></span><span id="leyenda-2">Jugador 2</span></p>
+  </article>
+
+  <article class="tarjeta">
+    <h2>Top 5</h2>
+    <ol id="mini-ranking" class="mini-ranking"><li class="ayuda">Cargando…</li></ol>
+  </article>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+{% endblock %}
