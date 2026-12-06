@@ -1,3 +1,4 @@
 Flask>=3,<4
 Flask-SocketIO>=5,<6
 paho-mqtt>=2,<3
+simple-websocket>=1,<2
