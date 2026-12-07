@@ -1,0 +1,136 @@
+{
+ "titulo": "Calentamiento · 90 BPM",
+ "bpm": 90,
+ "audio": null,
+ "duracion_ms": 24667,
+ "notas": [
+  {
+   "t_ms": 2000,
+   "jugador": 1
+  },
+  {
+   "t_ms": 2667,
+   "jugador": 2
+  },
+  {
+   "t_ms": 3333,
+   "jugador": 1
+  },
+  {
+   "t_ms": 4000,
+   "jugador": 2
+  },
+  {
+   "t_ms": 4667,
+   "jugador": 1
+  },
+  {
+   "t_ms": 5333,
+   "jugador": 2
+  },
+  {
+   "t_ms": 6000,
+   "jugador": 1
+  },
+  {
+   "t_ms": 6667,
+   "jugador": 2
+  },
+  {
+   "t_ms": 7333,
+   "jugador": 1
+  },
+  {
+   "t_ms": 8000,
+   "jugador": 2
+  },
+  {
+   "t_ms": 8667,
+   "jugador": 1
+  },
+  {
+   "t_ms": 9333,
+   "jugador": 2
+  },
+  {
+   "t_ms": 10000,
+   "jugador": 1
+  },
+  {
+   "t_ms": 10667,
+   "jugador": 2
+  },
+  {
+   "t_ms": 11333,
+   "jugador": 1
+  },
+  {
+   "t_ms": 12000,
+   "jugador": 2
+  },
+  {
+   "t_ms": 12667,
+   "jugador": 1
+  },
+  {
+   "t_ms": 13333,
+   "jugador": 2
+  },
+  {
+   "t_ms": 14000,
+   "jugador": 1
+  },
+  {
+   "t_ms": 14667,
+   "jugador": 2
+  },
+  {
+   "t_ms": 15333,
+   "jugador": 1
+  },
+  {
+   "t_ms": 16000,
+   "jugador": 2
+  },
+  {
+   "t_ms": 16667,
+   "jugador": 1
+  },
+  {
+   "t_ms": 17333,
+   "jugador": 2
+  },
+  {
+   "t_ms": 18000,
+   "jugador": 1
+  },
+  {
+   "t_ms": 18667,
+   "jugador": 2
+  },
+  {
+   "t_ms": 19333,
+   "jugador": 1
+  },
+  {
+   "t_ms": 20000,
+   "jugador": 2
+  },
+  {
+   "t_ms": 20667,
+   "jugador": 1
+  },
+  {
+   "t_ms": 21333,
+   "jugador": 2
+  },
+  {
+   "t_ms": 22000,
+   "jugador": 1
+  },
+  {
+   "t_ms": 22667,
+   "jugador": 2
+  }
+ ]
+}

@@ -1,0 +1,264 @@
+{
+ "titulo": "Pregunta y respuesta · 120 BPM",
+ "bpm": 120,
+ "audio": null,
+ "duracion_ms": 31500,
+ "notas": [
+  {
+   "t_ms": 2000,
+   "jugador": 1
+  },
+  {
+   "t_ms": 2250,
+   "jugador": 1
+  },
+  {
+   "t_ms": 2500,
+   "jugador": 1
+  },
+  {
+   "t_ms": 2750,
+   "jugador": 1
+  },
+  {
+   "t_ms": 4000,
+   "jugador": 2
+  },
+  {
+   "t_ms": 4250,
+   "jugador": 2
+  },
+  {
+   "t_ms": 4500,
+   "jugador": 2
+  },
+  {
+   "t_ms": 4750,
+   "jugador": 2
+  },
+  {
+   "t_ms": 6000,
+   "jugador": 2
+  },
+  {
+   "t_ms": 6250,
+   "jugador": 2
+  },
+  {
+   "t_ms": 6500,
+   "jugador": 2
+  },
+  {
+   "t_ms": 6750,
+   "jugador": 2
+  },
+  {
+   "t_ms": 8000,
+   "jugador": 1
+  },
+  {
+   "t_ms": 8250,
+   "jugador": 1
+  },
+  {
+   "t_ms": 8500,
+   "jugador": 1
+  },
+  {
+   "t_ms": 8750,
+   "jugador": 1
+  },
+  {
+   "t_ms": 10000,
+   "jugador": 1
+  },
+  {
+   "t_ms": 10250,
+   "jugador": 1
+  },
+  {
+   "t_ms": 10500,
+   "jugador": 1
+  },
+  {
+   "t_ms": 10750,
+   "jugador": 1
+  },
+  {
+   "t_ms": 12000,
+   "jugador": 2
+  },
+  {
+   "t_ms": 12250,
+   "jugador": 2
+  },
+  {
+   "t_ms": 12500,
+   "jugador": 2
+  },
+  {
+   "t_ms": 12750,
+   "jugador": 2
+  },
+  {
+   "t_ms": 14000,
+   "jugador": 2
+  },
+  {
+   "t_ms": 14250,
+   "jugador": 2
+  },
+  {
+   "t_ms": 14500,
+   "jugador": 2
+  },
+  {
+   "t_ms": 14750,
+   "jugador": 2
+  },
+  {
+   "t_ms": 16000,
+   "jugador": 1
+  },
+  {
+   "t_ms": 16250,
+   "jugador": 1
+  },
+  {
+   "t_ms": 16500,
+   "jugador": 1
+  },
+  {
+   "t_ms": 16750,
+   "jugador": 1
+  },
+  {
+   "t_ms": 18000,
+   "jugador": 1
+  },
+  {
+   "t_ms": 18250,
+   "jugador": 1
+  },
+  {
+   "t_ms": 18500,
+   "jugador": 1
+  },
+  {
+   "t_ms": 18750,
+   "jugador": 1
+  },
+  {
+   "t_ms": 20000,
+   "jugador": 2
+  },
+  {
+   "t_ms": 20250,
+   "jugador": 2
+  },
+  {
+   "t_ms": 20500,
+   "jugador": 2
+  },
+  {
+   "t_ms": 20750,
+   "jugador": 2
+  },
+  {
+   "t_ms": 22000,
+   "jugador": 2
+  },
+  {
+   "t_ms": 22250,
+   "jugador": 2
+  },
+  {
+   "t_ms": 22500,
+   "jugador": 2
+  },
+  {
+   "t_ms": 22750,
+   "jugador": 2
+  },
+  {
+   "t_ms": 24000,
+   "jugador": 1
+  },
+  {
+   "t_ms": 24250,
+   "jugador": 1
+  },
+  {
+   "t_ms": 24500,
+   "jugador": 1
+  },
+  {
+   "t_ms": 24750,
+   "jugador": 1
+  },
+  {
+   "t_ms": 26000,
+   "jugador": 1
+  },
+  {
+   "t_ms": 26000,
+   "jugador": 2
+  },
+  {
+   "t_ms": 26500,
+   "jugador": 1
+  },
+  {
+   "t_ms": 26500,
+   "jugador": 2
+  },
+  {
+   "t_ms": 27000,
+   "jugador": 1
+  },
+  {
+   "t_ms": 27000,
+   "jugador": 2
+  },
+  {
+   "t_ms": 27500,
+   "jugador": 1
+  },
+  {
+   "t_ms": 27500,
+   "jugador": 2
+  },
+  {
+   "t_ms": 28000,
+   "jugador": 1
+  },
+  {
+   "t_ms": 28000,
+   "jugador": 2
+  },
+  {
+   "t_ms": 28500,
+   "jugador": 1
+  },
+  {
+   "t_ms": 28500,
+   "jugador": 2
+  },
+  {
+   "t_ms": 29000,
+   "jugador": 1
+  },
+  {
+   "t_ms": 29000,
+   "jugador": 2
+  },
+  {
+   "t_ms": 29500,
+   "jugador": 1
+  },
+  {
+   "t_ms": 29500,
+   "jugador": 2
+  }
+ ]
+}
