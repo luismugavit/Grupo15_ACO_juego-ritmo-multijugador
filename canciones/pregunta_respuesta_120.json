@@ -1,7 +1,7 @@
 {
  "titulo": "Pregunta y respuesta · 120 BPM",
  "bpm": 120,
- "audio": null,
+ "audio": "pregunta_respuesta_120.wav",
  "duracion_ms": 31500,
  "notas": [
   {
