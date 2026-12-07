@@ -7,3 +7,6 @@ venv/
 .vscode/
 .idea/
 .DS_Store
+*.db-wal
+*.db-shm
+datos/
