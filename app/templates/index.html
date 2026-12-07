@@ -1,0 +1,85 @@
+{% extends "base.html" %}
+{% block titulo %}Jugar{% endblock %}
+{% block clase_body %}pagina-juego{% endblock %}
+{% block contenido %}
+
+<!-- Pantalla 1: lobby y selección de canción -->
+<section id="pantalla-lobby" class="pantalla activa">
+  <div class="lobby">
+    <div class="tarjeta">
+      <h1>Elige canción</h1>
+      {% if canciones %}
+      <ul class="canciones" role="radiogroup">
+        {% for c in canciones %}
+        <li>
+          <label class="cancion">
+            <input type="radio" name="cancion" value="{{ c.id }}" {% if loop.first %}checked{% endif %}>
+            <span class="cancion-titulo">{{ c.titulo }}</span>
+            <span class="cancion-datos">{{ c.bpm }} BPM · {{ (c.duracion_ms / 1000) | round | int }} s · {{ c.notas }} notas</span>
+          </label>
+        </li>
+        {% endfor %}
+      </ul>
+      {% else %}
+      <p class="aviso">No hay canciones en app/static/canciones/.</p>
+      {% endif %}
+    </div>
+
+    <div class="tarjeta">
+      <h2>Jugadores</h2>
+      <div class="jugadores-form">
+        <label class="campo j1">Mando 1 <input id="nombre-1" maxlength="16" placeholder="Jugador 1"></label>
+        <label class="campo j2">Mando 2 <input id="nombre-2" maxlength="16" placeholder="Jugador 2"></label>
+      </div>
+
+      <h2>Calibración</h2>
+      <label class="campo">
+        Offset música–pulsación: <strong><output id="offset-valor">0</output> ms</strong>
+        <input id="offset" type="range" min="-300" max="300" step="5" value="0">
+      </label>
+      <p class="ayuda">Si en el dashboard el desvío medio sale positivo (pulsáis tarde), súbelo esa cantidad.
+        <span id="latencia-audio"></span></p>
+
+      <button id="btn-empezar" class="boton grande" {% if not canciones %}disabled{% endif %}>Empezar partida</button>
+      <p id="error-lobby" class="error" role="alert"></p>
+    </div>
+  </div>
+</section>
+
+<!-- Pantalla 2: juego -->
+<section id="pantalla-juego" class="pantalla">
+  <div class="marcadores">
+    <div class="marcador j1"><span class="nombre" id="m-nombre-1">Jugador 1</span>
+      <span class="puntos" id="m-puntos-1">0</span><span class="racha" id="m-racha-1"></span></div>
+    <div class="cancion-actual"><span id="titulo-partida"></span>
+      <div class="progreso"><div id="barra-progreso"></div></div></div>
+    <div class="marcador j2"><span class="nombre" id="m-nombre-2">Jugador 2</span>
+      <span class="puntos" id="m-puntos-2">0</span><span class="racha" id="m-racha-2"></span></div>
+  </div>
+  <canvas id="lienzo" aria-label="Pista del juego: las notas caen hacia la línea de golpeo"></canvas>
+  <div class="acciones-juego">
+    <button id="btn-sonido" class="boton" hidden>Activar sonido</button>
+    <button id="btn-abandonar" class="boton secundario">Abandonar</button>
+  </div>
+</section>
+
+<!-- Pantalla 3: resultados -->
+<section id="pantalla-resultados" class="pantalla">
+  <div class="tarjeta resultados">
+    <h1 id="ganador"></h1>
+    <table class="tabla">
+      <thead><tr><th></th><th>Puntuación</th><th>Precisión</th><th>Racha máx.</th><th>Aciertos</th><th>Fallos</th></tr></thead>
+      <tbody id="tabla-resultados"></tbody>
+    </table>
+    <div class="acciones">
+      <button id="btn-otra" class="boton">Otra partida</button>
+      <a class="boton secundario" href="{{ url_for('ranking') }}">Ver ranking</a>
+    </div>
+  </div>
+</section>
+
+<div id="aviso-flotante" class="aviso-flotante" hidden></div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/juego.js') }}"></script>
+{% endblock %}

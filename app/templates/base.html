@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block titulo %}Juego de ritmo{% endblock %} · ACO Grupo 15</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 1a7 7 0 0 0 0 14z' fill='%23ff4f7b'/%3E%3Cpath d='M8 1a7 7 0 0 1 0 14z' fill='%233ec5ff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/estilo.css') }}">
+</head>
+<body class="{% block clase_body %}{% endblock %}">
+  <header class="cabecera">
+    <a class="marca" href="{{ url_for('inicio') }}"><span class="marca-punto"></span>Dual Rhythm</a>
+    <nav>
+      <a href="{{ url_for('inicio') }}">Jugar</a>
+      <a href="{{ url_for('dashboard') }}">Dashboard</a>
+      <a href="{{ url_for('ranking') }}">Ranking</a>
+    </nav>
+    <span id="conexion" class="conexion" data-estado="conectando">Conectando…</span>
+  </header>
+  <main>
+    {% block contenido %}{% endblock %}
+  </main>
+  <!-- Socket.IO va en local: la demo no puede depender de internet en el aula. -->
+  <script src="{{ url_for('static', filename='vendor/socket.io.min.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/comun.js') }}"></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>
