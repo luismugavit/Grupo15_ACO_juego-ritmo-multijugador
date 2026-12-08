@@ -1,7 +1,7 @@
 {
  "titulo": "Calentamiento · 90 BPM",
  "bpm": 90,
- "audio": null,
+ "audio": "calentamiento_90.wav",
  "duracion_ms": 24667,
  "notas": [
   {
