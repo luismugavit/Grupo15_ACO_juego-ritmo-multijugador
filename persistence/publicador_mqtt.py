@@ -9,8 +9,9 @@ ESPERA_CONFIRMACION_S = 2
 def crear_cliente_paho():
     import paho.mqtt.client as mqtt  # aquí dentro: sin paho-mqtt el resto funciona igual
 
-    return mqtt.Client(mqtt.CallbackAPIVersion.VERSION2, client_id="ritmo-persistencia")
-
+    if hasattr(mqtt, "CallbackAPIVersion"):  # paho-mqtt 2.x
+        return mqtt.Client(mqtt.CallbackAPIVersion.VERSION2, client_id="ritmo-persistencia")
+    return mqtt.Client(client_id="ritmo-persistencia")  # paho-mqtt 1.x (apt de Bookworm)
 
 def publicar_resultados(cola_mqtt, crear_cliente=None):
     cliente = conectar(crear_cliente or crear_cliente_paho, config.MQTT_BROKER, config.MQTT_PUERTO)
